@@ -1,4 +1,4 @@
-import { removeWhiteSpace } from "@moontalk/text"
+import { removeWhiteSpace } from "@cutticat/text"
 
 /**
  * Форматирует email адрес.

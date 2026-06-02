@@ -1,6 +1,6 @@
-# @moontalk/contacts
+# @cutticat/contacts
 
-Библиотека для определения типа, нормализации и форматирования контактов (email, телефон) в проекте MoonTalk.
+Библиотека для определения типа, нормализации и форматирования контактов (email, телефон) в проекте CuttiCat.
 
 ## Содержание
 
@@ -25,7 +25,7 @@
 ## Установка
 
 ```bash
-pnpm i @moontalk/contacts
+pnpm i @cutticat/contacts
 ```
 
 ## Быстрый старт
@@ -39,7 +39,7 @@ import {
   normalizeContact,
   formatContact,
   formatContactAsYouType,
-} from "@moontalk/contacts"
+} from "@cutticat/contacts"
 
 // Определение типа
 detectContactType("user@example.com") // "email"

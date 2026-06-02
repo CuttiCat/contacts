@@ -1,11 +1,11 @@
 {
-  "name": "@moontalk/contacts",
+  "name": "@cutticat/contacts",
   "publishConfig": {
-    "registry": "https://registry.gitflic.ru/company/moontalk/package/-/npm/",
+    "registry": "https://registry.gitflic.ru/company/cutticat/package/-/npm/",
     "access": "restricted"
   },
   "version": "1.0.0",
-  "description": "MoonTalk library for parsing, normalizing and formatting contacts (email, phone)",
+  "description": "CuttiCat library for parsing, normalizing and formatting contacts (email, phone)",
   "type": "module",
   "packageManager": "pnpm@10.17.0",
   "engines": {
@@ -24,11 +24,11 @@
     "test:coverage": "tsx --test --experimental-test-coverage \"./tests/**/*.test.ts\""
   },
   "dependencies": {
-    "@moontalk/text": "^1.0.0",
+    "@cutticat/text": "^1.0.0",
     "libphonenumber-js": "^1.12.34"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.3.13",
+    "@biomejs/biome": "^2.3.16",
     "@types/node": "^25.0.3",
     "rimraf": "^6.1.0",
     "tsdown": "0.19.0-beta.2",

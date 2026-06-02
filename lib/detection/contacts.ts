@@ -1,4 +1,4 @@
-import { isBlank } from "@moontalk/text"
+import { isBlank } from "@cutticat/text"
 import type { ContactType } from "../types.js"
 
 /**

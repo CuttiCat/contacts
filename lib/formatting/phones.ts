@@ -1,5 +1,5 @@
 import { AsYouType, type CountryCode, parsePhoneNumberFromString } from "libphonenumber-js"
-import { countDigits } from "@moontalk/text"
+import { countDigits } from "@cutticat/text"
 
 /**
  * Форматирует номер телефона в международном формате.
