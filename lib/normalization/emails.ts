@@ -1,10 +1,10 @@
 /**
- * Нормализует email адрес.
+ * Normalizes an email address.
  *
- * Удаляет пробелы в начале и конце строки и приводит к нижнему регистру.
+ * Trims leading and trailing whitespace and converts to lowercase.
  *
- * @param email - Email адрес для нормализации
- * @returns Нормализованный email адрес
+ * @param email - Email address to normalize
+ * @returns Normalized email address
  * @example
  * ```typescript
  * normalizeEmail("  User@Example.COM  ") // "user@example.com"

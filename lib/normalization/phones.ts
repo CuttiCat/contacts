@@ -1,19 +1,19 @@
 import { parsePhoneNumberFromString, type CountryCode } from "libphonenumber-js"
 
 /**
- * Нормализует номер телефона.
+ * Normalizes a phone number.
  *
- * При успешном парсинге через libphonenumber-js возвращает E.164 формат (+79001234567).
- * При неудачном парсинге — удаляет нецифровые символы и добавляет префикс "+".
+ * On successful parse via libphonenumber-js returns E.164 format (+79001234567).
+ * On failed parse — strips non-digit characters and adds "+" prefix.
  *
- * @param phone - Номер телефона для нормализации
- * @param country - Код страны для парсинга (по умолчанию "RU")
- * @returns Нормализованный номер телефона
+ * @param phone - Phone number to normalize
+ * @param country - Country code for parsing (defaults to "RU")
+ * @returns Normalized phone number
  * @example
  * ```typescript
  * normalizePhone("8 (900) 123-45-67") // "+79001234567"
  * normalizePhone("+7 900 123 45 67") // "+79001234567"
- * normalizePhone("123") // "+123" (fallback при неудачном парсинге)
+ * normalizePhone("123") // "+123" (fallback on failed parse)
  * ```
  */
 export function normalizePhone(phone: string, country?: CountryCode): string {

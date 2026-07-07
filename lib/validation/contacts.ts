@@ -4,14 +4,14 @@ import { isValidEmail } from "./emails.js"
 import { isValidPhone } from "./phones.js"
 
 /**
- * Проверяет, является ли контакт валидным.
+ * Checks whether a contact is valid.
  *
- * Автоматически определяет тип и вызывает соответствующую валидацию.
- * Для пустой строки возвращает false.
+ * Automatically detects type and calls the appropriate validation.
+ * Returns false for empty strings.
  *
- * @param contact - Контакт для проверки
- * @param contactType - Тип контакта (если не указан, определяется автоматически)
- * @returns true, если контакт валиден
+ * @param contact - Contact to validate
+ * @param contactType - Contact type (auto-detected if omitted)
+ * @returns true if the contact is valid
  *
  * @example
  * ```typescript

@@ -19,11 +19,11 @@ test("detectContactType detects phone correctly", () => {
 })
 
 test("detectContactType handles edge cases", () => {
-  // Строка с цифрами и символами, но без @ - должна быть phone
+  // String with digits and symbols but no @ — should be phone
   assert.strictEqual(detectContactType("1234567890"), "phone")
-  // Строка с @ - должна быть email
+  // String with @ — should be email
   assert.strictEqual(detectContactType("@"), "email")
-  // Строка с буквами и @ - должна быть email
+  // String with letters and @ — should be email
   assert.strictEqual(detectContactType("a@"), "email")
 })
 

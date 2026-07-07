@@ -17,29 +17,29 @@ test("formatEmail formats email addresses correctly", () => {
 })
 
 test("formatPhone formats phone numbers correctly", () => {
-  // Российские номера
+  // Russian numbers
   assert.strictEqual(formatPhone("89001234567"), "+7 900 123 45 67")
   assert.strictEqual(formatPhone("+79001234567"), "+7 900 123 45 67")
   assert.strictEqual(formatPhone("8 (900) 123-45-67"), "+7 900 123 45 67")
 
-  // С указанием страны
+  // With explicit country
   assert.strictEqual(formatPhone("89001234567", "RU"), "+7 900 123 45 67")
 
-  // Если парсинг не удался, возвращается исходная строка
+  // If parsing fails, returns the original string
   assert.strictEqual(formatPhone("invalid"), "invalid")
 })
 
 test("formatPhoneAsYouType formats phone numbers as you type", () => {
-  // Российские номера
+  // Russian numbers
   assert.strictEqual(formatPhoneAsYouType("89001234567"), "7 900 123 45 67")
   assert.strictEqual(formatPhoneAsYouType("+79001234567"), "7 900 123 45 67")
   assert.strictEqual(formatPhoneAsYouType("8 (900) 123-45-67"), "7 900 123 45 67")
 
-  // Частичный ввод
+  // Partial input
   assert.strictEqual(formatPhoneAsYouType("8900"), "8 900")
   assert.strictEqual(formatPhoneAsYouType("8900123"), "8 900 123")
 
-  // С указанием страны
+  // With explicit country
   assert.strictEqual(formatPhoneAsYouType("89001234567", "RU"), "7 900 123 45 67")
 })
 
@@ -55,50 +55,50 @@ test("formatContactAsYouType returns original string for blank input", () => {
 })
 
 test("formatContact formats contacts with auto-detection", () => {
-  // Email-адреса
+  // Email addresses
   assert.strictEqual(formatContact("  User @ Example . COM  "), "user@example.com")
   assert.strictEqual(formatContact("test@test.ru"), "test@test.ru")
 
-  // Телефоны
+  // Phones
   assert.strictEqual(formatContact("89001234567"), "+7 900 123 45 67")
   assert.strictEqual(formatContact("+79001234567"), "+7 900 123 45 67")
 
-  // Неизвестный тип возвращает исходную строку
+  // Unknown type returns the original string
   assert.strictEqual(formatContact("unknown"), "unknown")
 })
 
 test("formatContact formats contacts with explicit type", () => {
-  // Email с явным типом
+  // Email with explicit type
   assert.strictEqual(formatContact("  User @ Example . COM  ", "email"), "user@example.com")
   assert.strictEqual(formatContact("TEST@DOMAIN.COM", "email"), "test@domain.com")
 
-  // Телефон с явным типом
+  // Phone with explicit type
   assert.strictEqual(formatContact("89001234567", "phone"), "+7 900 123 45 67")
   assert.strictEqual(formatContact("+79001234567", "phone"), "+7 900 123 45 67")
 })
 
 test("formatContactAsYouType formats contacts as you type with auto-detection", () => {
-  // Email-адреса
+  // Email addresses
   assert.strictEqual(formatContactAsYouType("  User @ Example . COM  "), "user@example.com")
   assert.strictEqual(formatContactAsYouType("test@test.ru"), "test@test.ru")
 
-  // Телефоны
+  // Phones
   assert.strictEqual(formatContactAsYouType("89001234567"), "7 900 123 45 67")
   assert.strictEqual(formatContactAsYouType("+79001234567"), "7 900 123 45 67")
 
-  // Неизвестный тип возвращает исходную строку
+  // Unknown type returns the original string
   assert.strictEqual(formatContactAsYouType("unknown"), "unknown")
 })
 
 test("formatContactAsYouType formats contacts as you type with explicit type", () => {
-  // Email с явным типом
+  // Email with explicit type
   assert.strictEqual(
     formatContactAsYouType("  User @ Example . COM  ", "email"),
     "user@example.com"
   )
   assert.strictEqual(formatContactAsYouType("TEST@DOMAIN.COM", "email"), "test@domain.com")
 
-  // Телефон с явным типом
+  // Phone with explicit type
   assert.strictEqual(formatContactAsYouType("89001234567", "phone"), "7 900 123 45 67")
   assert.strictEqual(formatContactAsYouType("+79001234567", "phone"), "7 900 123 45 67")
 })

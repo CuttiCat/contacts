@@ -1,34 +1,34 @@
 # @cutticat/contacts
 
-Библиотека для определения типа, нормализации и форматирования контактов (email, телефон) в проекте CuttiCat.
+Library for detecting type, normalizing, and formatting contacts (email, phone).
 
-## Содержание
+## Contents
 
-- [Обзор](#обзор)
-- [Установка](#установка)
-- [Быстрый старт](#быстрый-старт)
+- [Overview](#overview)
+- [Installation](#installation)
+- [Quick start](#quick-start)
 - [API](#api)
-- [Документация](#документация)
-- [Требования](#требования)
+- [Documentation](#documentation)
+- [Requirements](#requirements)
 
-## Обзор
+## Overview
 
-Библиотека предоставляет:
+The library provides:
 
-- **Определение типа** — автоматически распознаёт email или телефон по содержимому строки
-- **Валидацию** — проверка формата email и телефона
-- **Нормализацию** — приводит контакт к каноническому виду (E.164 для телефонов)
-- **Форматирование** — отображает контакт в удобном для пользователя виде
+- **Type detection** — automatically recognizes email or phone from string content
+- **Validation** — checks email and phone format
+- **Normalization** — converts contacts to canonical form (E.164 for phones)
+- **Formatting** — displays contacts in a user-friendly format
 
-Для пустой или состоящей только из пробелов строки `detectContactType` возвращает `undefined`; `normalizeContact` и `formatContact` в этом случае возвращают исходную строку без изменений.
+For an empty or whitespace-only string, `detectContactType` returns `undefined`; in that case `normalizeContact` and `formatContact` return the original string unchanged.
 
-## Установка
+## Installation
 
 ```bash
 pnpm i @cutticat/contacts
 ```
 
-## Быстрый старт
+## Quick start
 
 ```typescript
 import {
@@ -41,61 +41,62 @@ import {
   formatContactAsYouType,
 } from "@cutticat/contacts"
 
-// Определение типа
+// Type detection
 detectContactType("user@example.com") // "email"
 detectContactType("+79001234567") // "phone"
 detectContactType("") // undefined
 
-// Валидация
+// Validation
 isValidEmail("user@example.com") // true
 isValidPhone("+79001234567") // true
 isValidContact("invalid") // false
 
-// Нормализация (для хранения)
+// Normalization (for storage)
 normalizeContact("  User@Example.COM  ") // "user@example.com"
 normalizeContact("8 (900) 123-45-67") // "+79001234567"
 normalizeContact("") // ""
 
-// Форматирование (для отображения)
+// Formatting (for display)
 formatContact("89001234567") // "+7 900 123 45 67"
 formatContact("  User @ Example . COM  ") // "user@example.com"
 
-// As-you-type форматирование (для полей ввода)
+// As-you-type formatting (for input fields)
 formatContactAsYouType("89001234567") // "7 900 123 45 67"
 ```
 
 ## API
 
-### Функции
+### Functions
 
-- `detectContactType(contact)` — определяет тип контакта; для пустой строки — `undefined`
-- `isValidEmail(email)` — проверяет формат email (мягкая валидация: `[^\s@]+@[^\s@]+`)
-- `isValidPhone(phone, country?)` — проверяет номер телефона (libphonenumber-js)
-- `isValidContact(contact, contactType?)` — проверяет контакт по типу
-- `normalizeContact(contact, contactType?)` — нормализует контакт; при `undefined` типа возвращает исходную строку
-- `formatContact(contact, type?)` — форматирует контакт для отображения
-- `formatContactAsYouType(contact, type?)` — форматирует по мере ввода (телефоны)
-- `normalizeEmail(email)` — нормализует email
-- `normalizePhone(phone, country?)` — нормализует телефон в E.164
-- `formatEmail(email)` — форматирует email
-- `formatPhone(phone, country?)` — форматирует телефон в международном формате
-- `formatPhoneAsYouType(phone, country?)` — as-you-type форматирование телефона
+- `detectContactType(contact)` — detects contact type; returns `undefined` for empty strings
+- `isValidEmail(email)` — checks email format (lenient validation: `[^\s@]+@[^\s@]+`)
+- `isValidPhone(phone, country?)` — checks phone number (libphonenumber-js)
+- `isValidContact(contact, contactType?)` — validates contact by type
+- `normalizeContact(contact, contactType?)` — normalizes contact; returns original string when type is `undefined`
+- `formatContact(contact, type?)` — formats contact for display
+- `formatContactAsYouType(contact, type?)` — formats as you type (phones)
+- `normalizeEmail(email)` — normalizes email
+- `normalizePhone(phone, country?)` — normalizes phone to E.164
+- `formatEmail(email)` — formats email
+- `formatPhone(phone, country?)` — formats phone in international format
+- `formatPhoneAsYouType(phone, country?)` — as-you-type phone formatting
 
-### Типы
+### Types
 
-- `ContactType` — `"email" | "phone"`; экспортируется для использования в типах и аннотациях
+- `ContactType` — `"email" | "phone"`; exported for use in types and annotations
 
-## Документация
+## Documentation
 
-Подробная документация:
+Detailed documentation:
 
-- [Структура проекта](documents/STRUCTURE.md)
-- [Скрипты](documents/SCRIPTS.md)
-- [Руководство по стилю](documents/STYLE_GUIDE.md)
+- [Project structure](documents/STRUCTURE.md)
+- [Scripts](documents/SCRIPTS.md)
+- [Style guide](documents/STYLE_GUIDE.md)
+- [Contributing](documents/CONTRIBUTING.md)
 
-Полная документация API доступна в JSDoc-комментариях.
+Full API documentation is available in JSDoc comments.
 
-## Требования
+## Requirements
 
 - Node.js >= 22.0.0
 - pnpm >= 10.17.0

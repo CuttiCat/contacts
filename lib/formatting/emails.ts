@@ -1,12 +1,12 @@
 import { removeWhiteSpace } from "@cutticat/text"
 
 /**
- * Форматирует email адрес.
+ * Formats an email address.
  *
- * Удаляет все пробельные символы (включая внутренние) и приводит к нижнему регистру.
+ * Removes all whitespace characters (including internal) and converts to lowercase.
  *
- * @param email - Email адрес для форматирования
- * @returns Отформатированный email адрес
+ * @param email - Email address to format
+ * @returns Formatted email address
  * @example
  * ```typescript
  * formatEmail("  User @ Example . COM  ") // "user@example.com"

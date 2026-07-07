@@ -11,21 +11,21 @@ test("normalizeEmail normalizes email addresses correctly", () => {
 })
 
 test("normalizePhone normalizes phone numbers to E.164", () => {
-  // Российские номера (default RU)
+  // Russian numbers (default RU)
   assert.strictEqual(normalizePhone("8 (900) 123-45-67"), "+79001234567")
   assert.strictEqual(normalizePhone("+7 900 123 45 67"), "+79001234567")
   assert.strictEqual(normalizePhone("9001234567"), "+79001234567")
   assert.strictEqual(normalizePhone("89001234567"), "+79001234567")
   assert.strictEqual(normalizePhone("+79001234567"), "+79001234567")
 
-  // Международные номера
+  // International numbers
   assert.strictEqual(normalizePhone("+1-234-567-8900"), "+12345678900")
 
-  // Fallback при неудачном парсинге (нет цифр или невалидный номер)
+  // Fallback on failed parse (no digits or invalid number)
   assert.strictEqual(normalizePhone("x"), "+")
   assert.strictEqual(normalizePhone("abc"), "+")
 
-  // С указанием страны
+  // With explicit country
   assert.strictEqual(normalizePhone("(123) 456-7890", "US"), "+11234567890")
 })
 

@@ -1,7 +1,7 @@
 /**
- * Тип контакта.
+ * Contact type.
  *
- * Определяется автоматически через {@link detectContactType} или передаётся явно
- * в функциях нормализации и форматирования.
+ * Detected automatically via {@link detectContactType} or passed explicitly
+ * to normalization and formatting functions.
  */
 export type ContactType = "email" | "phone"

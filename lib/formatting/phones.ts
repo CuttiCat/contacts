@@ -2,14 +2,14 @@ import { AsYouType, type CountryCode, parsePhoneNumberFromString } from "libphon
 import { countDigits } from "@cutticat/text"
 
 /**
- * Форматирует номер телефона в международном формате.
+ * Formats a phone number in international format.
  *
- * Использует библиотеку libphonenumber-js для парсинга и форматирования.
- * По умолчанию используется код страны "RU" (Россия).
+ * Uses libphonenumber-js for parsing and formatting.
+ * Defaults to country code "RU" (Russia).
  *
- * @param phone - Номер телефона для форматирования
- * @param country - Код страны для парсинга (по умолчанию "RU")
- * @returns Отформатированный номер телефона в международном формате или исходная строка, если парсинг не удался
+ * @param phone - Phone number to format
+ * @param country - Country code for parsing (defaults to "RU")
+ * @returns Formatted phone number in international format, or the original string if parsing fails
  * @example
  * ```typescript
  * formatPhone("89001234567") // "+7 900 123 45 67"
@@ -21,15 +21,15 @@ export function formatPhone(phone: string, country?: CountryCode): string {
 }
 
 /**
- * Форматирует номер телефона в процессе ввода (as-you-type форматирование).
+ * Formats a phone number as you type (as-you-type formatting).
  *
- * Удаляет все нецифровые символы, применяет форматирование по мере ввода через AsYouType.
- * Если номер валиден и не международный — преобразует в международный формат.
- * В результате удаляются символы "+", "(" и ")", множественные дефисы заменяются на пробелы.
+ * Removes all non-digit characters, applies formatting as you type via AsYouType.
+ * If the number is valid and not international — converts to international format.
+ * Removes "+", "(", and ")" from the result; multiple hyphens are replaced with spaces.
  *
- * @param phone - Номер телефона для форматирования
- * @param country - Код страны для парсинга (по умолчанию "RU")
- * @returns Отформатированный номер телефона
+ * @param phone - Phone number to format
+ * @param country - Country code for parsing (defaults to "RU")
+ * @returns Formatted phone number
  * @example
  * ```typescript
  * formatPhoneAsYouType("89001234567") // "7 900 123 45 67"

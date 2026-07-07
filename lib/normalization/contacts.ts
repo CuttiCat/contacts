@@ -4,15 +4,15 @@ import { normalizeEmail } from "./emails.js"
 import { normalizePhone } from "./phones.js"
 
 /**
- * Нормализует контакт (email или телефон).
+ * Normalizes a contact (email or phone).
  *
- * Автоматически определяет тип контакта и применяет соответствующую нормализацию:
- * - Для email: удаляет пробелы и приводит к нижнему регистру
- * - Для телефона: нормализует в E.164 (при успешном парсинге) или "+" и цифры
+ * Automatically detects contact type and applies the appropriate normalization:
+ * - For email: trims whitespace and converts to lowercase
+ * - For phone: normalizes to E.164 (on successful parse) or "+" and digits
  *
- * @param contact - Контакт для нормализации
- * @param contactType - Тип контакта (если не указан, определяется автоматически; для пустой строки — undefined)
- * @returns Нормализованный контакт; для пустой строки или неопределённого типа возвращает исходную строку
+ * @param contact - Contact to normalize
+ * @param contactType - Contact type (auto-detected if omitted; `undefined` for empty strings)
+ * @returns Normalized contact; returns the original string for empty strings or undefined type
  * @example
  * ```typescript
  * normalizeContact("  User@Example.COM  ") // "user@example.com"

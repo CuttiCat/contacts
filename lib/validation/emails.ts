@@ -1,11 +1,11 @@
 /**
- * Проверяет, является ли строка валидным email.
+ * Checks whether a string is a valid email.
  *
- * Использует мягкую валидацию: [^\s@]+@[^\s@]+
- * Пробелы в начале и конце отсекаются перед проверкой.
+ * Uses lenient validation: [^\s@]+@[^\s@]+
+ * Leading and trailing whitespace is trimmed before validation.
  *
- * @param email - Строка для проверки
- * @returns true, если строка соответствует формату email
+ * @param email - String to validate
+ * @returns true if the string matches email format
  *
  * @example
  * ```typescript

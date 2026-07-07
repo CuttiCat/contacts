@@ -1,5 +1,5 @@
 /**
- * @cutticat/contacts — определение типа, нормализация и форматирование контактов (email, телефон).
+ * @cutticat/contacts — contact type detection, normalization, and formatting (email, phone).
  *
  * @packageDocumentation
  */

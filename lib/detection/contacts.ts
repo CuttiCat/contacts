@@ -2,14 +2,14 @@ import { isBlank } from "@cutticat/text"
 import type { ContactType } from "../types.js"
 
 /**
- * Определяет тип контакта (email или телефон).
+ * Detects contact type (email or phone).
  *
- * Для пустой или состоящей только из пробелов строки возвращает `undefined`.
- * Иначе проверяет наличие символов, характерных для email (@, буквы, точки, подчёркивания).
- * Если такие символы найдены — "email", иначе "phone".
+ * Returns `undefined` for empty or whitespace-only strings.
+ * Otherwise checks for characters typical of email (@, letters, dots, underscores).
+ * If such characters are found — "email", otherwise "phone".
  *
- * @param contact - Контакт для определения типа
- * @returns Тип контакта ("email" | "phone") или `undefined` для пустой строки
+ * @param contact - Contact to detect type for
+ * @returns Contact type ("email" | "phone") or `undefined` for empty strings
  * @example
  * ```typescript
  * detectContactType("user@example.com") // "email"
