@@ -20,7 +20,8 @@ The library provides:
 - **Normalization** — converts contacts to canonical form (E.164 for phones)
 - **Formatting** — displays contacts in a user-friendly format
 
-For an empty or whitespace-only string, `detectContactType` returns `undefined`; in that case `normalizeContact` and `formatContact` return the original string unchanged.
+For an empty or whitespace-only string, `detectContactType` returns `undefined`; in that case
+`normalizeContact` and `formatContact` return the original string unchanged.
 
 ## Installation
 
@@ -72,7 +73,8 @@ formatContactAsYouType("89001234567") // "7 900 123 45 67"
 - `isValidEmail(email)` — checks email format (lenient validation: `[^\s@]+@[^\s@]+`)
 - `isValidPhone(phone, country?)` — checks phone number (libphonenumber-js)
 - `isValidContact(contact, contactType?)` — validates contact by type
-- `normalizeContact(contact, contactType?)` — normalizes contact; returns original string when type is `undefined`
+- `normalizeContact(contact, contactType?)` — normalizes contact; returns original string when type
+  is `undefined`
 - `formatContact(contact, type?)` — formats contact for display
 - `formatContactAsYouType(contact, type?)` — formats as you type (phones)
 - `normalizeEmail(email)` — normalizes email
