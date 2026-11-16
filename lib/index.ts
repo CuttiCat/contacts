@@ -4,9 +4,9 @@
  * @packageDocumentation
  */
 
-export * from "./detection/index.js"
-export * from "./normalization/index.js"
-export * from "./formatting/index.js"
-export * from "./validation/index.js"
+export * from "./detection/index.ts"
+export * from "./normalization/index.ts"
+export * from "./formatting/index.ts"
+export * from "./validation/index.ts"
 
-export * from "./types.js"
+export * from "./types.ts"

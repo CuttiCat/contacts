@@ -1,7 +1,7 @@
-import type { ContactType } from "../types.js"
-import { detectContactType } from "../detection/contacts.js"
-import { formatEmail } from "./emails.js"
-import { formatPhone, formatPhoneAsYouType } from "./phones.js"
+import type { ContactType } from "../types.ts"
+import { detectContactType } from "../detection/contacts.ts"
+import { formatEmail } from "./emails.ts"
+import { formatPhone, formatPhoneAsYouType } from "./phones.ts"
 
 /**
  * Formats a contact (email or phone).

@@ -1,7 +1,7 @@
-import type { ContactType } from "../types.js"
-import { detectContactType } from "../detection/contacts.js"
-import { normalizeEmail } from "./emails.js"
-import { normalizePhone } from "./phones.js"
+import type { ContactType } from "../types.ts"
+import { detectContactType } from "../detection/contacts.ts"
+import { normalizeEmail } from "./emails.ts"
+import { normalizePhone } from "./phones.ts"
 
 /**
  * Normalizes a contact (email or phone).

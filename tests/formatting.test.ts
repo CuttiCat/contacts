@@ -6,7 +6,7 @@ import {
   formatPhoneAsYouType,
   formatContact,
   formatContactAsYouType,
-} from "@/formatting/index.js"
+} from "#/formatting/index.ts"
 
 test("formatEmail formats email addresses correctly", () => {
   assert.strictEqual(formatEmail("  User @ Example . COM  "), "user@example.com")

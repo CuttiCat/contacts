@@ -1,1 +1,1 @@
-export * from "./contacts.js"
+export * from "./contacts.ts"

@@ -1,5 +1,5 @@
 import { isBlank } from "@cutticat/text"
-import type { ContactType } from "../types.js"
+import type { ContactType } from "../types.ts"
 
 /**
  * Detects contact type (email or phone).

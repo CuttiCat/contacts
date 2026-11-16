@@ -1,6 +1,6 @@
 import { test } from "node:test"
 import assert from "node:assert"
-import { isValidEmail, isValidPhone, isValidContact } from "@/validation/index.js"
+import { isValidEmail, isValidPhone, isValidContact } from "#/validation/index.ts"
 
 test("isValidEmail validates email format", () => {
   assert.strictEqual(isValidEmail("user@example.com"), true)

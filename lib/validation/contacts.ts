@@ -1,7 +1,7 @@
-import type { ContactType } from "../types.js"
-import { detectContactType } from "../detection/contacts.js"
-import { isValidEmail } from "./emails.js"
-import { isValidPhone } from "./phones.js"
+import type { ContactType } from "../types.ts"
+import { detectContactType } from "../detection/contacts.ts"
+import { isValidEmail } from "./emails.ts"
+import { isValidPhone } from "./phones.ts"
 
 /**
  * Checks whether a contact is valid.

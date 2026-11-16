@@ -1,6 +1,6 @@
 import { test } from "node:test"
 import assert from "node:assert"
-import { detectContactType } from "@/detection/contacts.js"
+import { detectContactType } from "#/detection/contacts.ts"
 
 test("detectContactType detects email correctly", () => {
   assert.strictEqual(detectContactType("user@example.com"), "email")
