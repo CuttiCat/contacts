@@ -14,5 +14,5 @@ import { removeWhiteSpace } from "@cutticat/text"
  * ```
  */
 export function formatEmail(email: string): string {
-  return removeWhiteSpace(email).toLowerCase()
+  return removeWhiteSpace(email)?.toLowerCase() ?? ""
 }

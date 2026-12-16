@@ -3,7 +3,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "CuttiCat library for parsing, normalizing and formatting contacts (email, phone)",
   "author": "Maksim Victorovich Fomin",
   "repository": {
@@ -44,7 +44,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@cutticat/text": "^1.0.2",
+    "@cutticat/text": "^2.0.0",
     "libphonenumber-js": "^1.12.34"
   },
   "devDependencies": {

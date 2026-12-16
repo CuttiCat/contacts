@@ -14,6 +14,7 @@ test("formatEmail formats email addresses correctly", () => {
   assert.strictEqual(formatEmail("  TEST @ DOMAIN . COM  "), "test@domain.com")
   assert.strictEqual(formatEmail("user name@example.co.uk"), "username@example.co.uk")
   assert.strictEqual(formatEmail("a @ b . c"), "a@b.c")
+  assert.strictEqual(formatEmail("  "), "")
 })
 
 test("formatPhone formats phone numbers correctly", () => {
