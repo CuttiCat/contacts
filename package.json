@@ -4,7 +4,7 @@
     "access": "public"
   },
   "version": "1.1.1",
-  "description": "CuttiCat library for parsing, normalizing and formatting contacts (email, phone)",
+  "description": "Detect, validate, normalize and format emails and phone numbers",
   "author": "Maksim Victorovich Fomin",
   "repository": {
     "type": "git",

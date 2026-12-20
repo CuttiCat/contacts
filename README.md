@@ -1,6 +1,6 @@
 # @cutticat/contacts
 
-Library for detecting type, normalizing, and formatting contacts (email, phone).
+Detect whether a string is an email or a phone number, then validate, normalize and format it.
 
 ## Contents
 
