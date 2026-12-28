@@ -1,11 +1,11 @@
+import assert from "node:assert/strict"
 import { test } from "node:test"
-import assert from "node:assert"
 import {
+  formatContact,
+  formatContactAsYouType,
   formatEmail,
   formatPhone,
   formatPhoneAsYouType,
-  formatContact,
-  formatContactAsYouType,
 } from "#/formatting/index.ts"
 
 test("formatEmail formats email addresses correctly", () => {

@@ -1,4 +1,4 @@
-import { parsePhoneNumberFromString, type CountryCode } from "libphonenumber-js"
+import { type CountryCode, parsePhoneNumberFromString } from "libphonenumber-js"
 
 /**
  * Normalizes a phone number.

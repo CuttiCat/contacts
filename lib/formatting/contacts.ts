@@ -1,5 +1,5 @@
-import type { ContactType } from "../types.ts"
 import { detectContactType } from "../detection/contacts.ts"
+import type { ContactType } from "../types.ts"
 import { formatEmail } from "./emails.ts"
 import { formatPhone, formatPhoneAsYouType } from "./phones.ts"
 

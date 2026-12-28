@@ -1,6 +1,6 @@
+import assert from "node:assert/strict"
 import { test } from "node:test"
-import assert from "node:assert"
-import { normalizeEmail, normalizePhone, normalizeContact } from "#/normalization/index.ts"
+import { normalizeContact, normalizeEmail, normalizePhone } from "#/normalization/index.ts"
 
 test("normalizeEmail normalizes email addresses correctly", () => {
   assert.strictEqual(normalizeEmail("  User@Example.COM  "), "user@example.com")

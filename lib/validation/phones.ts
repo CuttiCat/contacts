@@ -1,4 +1,4 @@
-import { isValidPhoneNumber, type CountryCode } from "libphonenumber-js"
+import { type CountryCode, isValidPhoneNumber } from "libphonenumber-js"
 
 /**
  * Checks whether a string is a valid phone number.

@@ -1,5 +1,5 @@
+import assert from "node:assert/strict"
 import { test } from "node:test"
-import assert from "node:assert"
 import { detectContactType } from "#/detection/contacts.ts"
 
 test("detectContactType detects email correctly", () => {
